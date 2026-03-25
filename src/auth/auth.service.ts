@@ -4,7 +4,7 @@ import * as bcrypt from 'bcrypt';
 import { eq } from 'drizzle-orm';
 import { db } from 'src/db';
 import { usersTable } from 'src/db/schema';
-import { RegisterDto } from './dto/register.dto';\
+import { RegisterDto } from './dto/register.dto';
 import { LoginDto } from './dto/login.dto';
 
 @Injectable()
